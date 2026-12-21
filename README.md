@@ -1,13 +1,23 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Diogo%20Colassiol&fontColor=ffffff&fontSize=42&desc=Apps%20mobile%20e%20pain%C3%A9is%20web&descAlignY=72" alt="Diogo Colassiol" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:a855f7&height=220&section=header&text=Diogo%20Colassiol&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Apps%20%C2%B7%20Pain%C3%A9is%20%C2%B7%20Ferramentas%20para%20neg%C3%B3cios&descSize=18&descAlignY=58&animation=fadeIn" alt="Diogo Colassiol" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Do+prot%C3%B3tipo+%C3%A0+loja;Flutter+%C2%B7+React+%C2%B7+Supabase" alt="Do protótipo à loja" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=8B5CF6&center=true&vCenter=true&width=560&lines=Aplicativos+iOS+e+Android;Pain%C3%A9is+de+gest%C3%A3o+para+empresas;Ferramentas+que+poupam+tempo;Seguran%C3%A7a+e+confiabilidade+em+primeiro+lugar" alt="Apps, painéis e ferramentas" />
 </p>
 
-Desenvolvo **aplicativos de celular** e **painéis web**, da primeira tela até a publicação na loja.
-Hoje meus apps novos nascem em **Flutter**, com **Supabase** no back-end.
+Construo software que resolve problema real de empresa, do rascunho da primeira tela até o produto rodando nas mãos de quem usa.
+
+### 🎯 O que eu faço
+
+- 📱 **Aplicativos de celular**: iOS e Android, da ideia até a publicação nas lojas.
+- 📊 **Painéis de gestão**: sistemas web que juntam números, clientes e operação num lugar só, pra decidir com base em dado.
+- ⚙️ **Ferramentas e automações**: tiram da rotina da equipe o trabalho manual e repetitivo.
+
+### 🔒 Como eu trabalho
+
+Segurança vem primeiro: os dados de quem usa ficam protegidos desde a primeira linha de código, com acesso só a quem precisa e nenhuma senha ou chave exposta.
+O que eu entrego é feito pra funcionar todo dia, sem surpresa: testado antes de chegar no usuário e acompanhado depois que está no ar.
 
 ### 🚀 Em destaque
 
